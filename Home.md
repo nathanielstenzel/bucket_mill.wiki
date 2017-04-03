@@ -18,4 +18,9 @@ If you like this project, you could go to https://www.paypal.me/NathanielStenzel
 
 ***
 ## **What is broken?**
-Plenty! See the issues link!
+Plenty! See the issues link! 
+**Do not use this for rough cuts right now! If you do, inspect the cut paths closely since it may cut into wood where it should not!**
+
+***
+## **Notes**
+I just posted some issues for the first time on 4/3/2017 to help me keep track of what I need to fix and as a warning to those who may try to use this. 
