@@ -24,4 +24,5 @@ Plenty! See the issues link!
 
 ***
 ## **Notes**
-I just posted some issues for the first time on 4/3/2017 to help me keep track of what I need to fix and as a warning to those who may try to use this. 
+I just posted some issues for the first time on 4/3/2017 to help me keep track of what I need to fix and as a warning to those who may try to use this.
+The amount of resistance that the endmill receives must be minimal when doing a final pass. Therefore, skipping rough cuts is bad. Sadly, rough cuts need to be fixed right now.
