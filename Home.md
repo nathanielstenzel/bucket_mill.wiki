@@ -26,4 +26,5 @@ Not as much as there used to be. Now most of it is STL related. See the issues l
 ## **Notes**
 I just posted some issues for the first time on 4/3/2017 to help me keep track of what I need to fix and as a warning to those who may try to use this.
 The amount of resistance that the endmill receives must be minimal when doing a final pass. Therefore, skipping rough cuts is bad.
+
 ***It would be helpful to have someone to test or otherwise evaluate the cut paths. I can not claim to be an expert and I never used the professional CAM tools before.***
